@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Matt Miller Labs">
+  <rect width="32" height="32" rx="7" fill="#0c1218"/>
+  <rect x="1.25" y="1.25" width="29.5" height="29.5" rx="6" fill="none" stroke="#3dccc7" stroke-width="1.5"/>
+  <path d="M8 22.5V9.5h3.1l4.9 8.2 4.9-8.2H24v13h-2.7v-8.4l-4.4 7.3h-1.8l-4.4-7.3v8.4H8z" fill="#e8eef4"/>
+</svg>
